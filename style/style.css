@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.header{
+    background-color: #FAB4D6;
+}
+.banner{
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.banner-content{
+   width: 60%;
+   padding-right: 100px;
+}
+
+.banner-content h1{
+    font-size: 75px;
+    line-height: 1.1;
+    font-weight: 800px;
+   
+
+}
+.banner-content p{
+    font-size: 18px;
+    margin: 20px 0;
+    line-height: 1.5;
+    color: #1E1E1E;
+}
+
+.banner-img{
+    width: 40%;
+}
+.banner-img img{
+    width: 95%;
+    margin-bottom: -5px;
+}
+
+.btn-primary{
+    font-size: 18px;
+    background-color: #E55473;
+    color: #fff;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;    
+}
+
+
+/* flower collection section style */
+.title{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title h2{
+    font-size: 30px;
+  
+}
+.title p{
+    font-size: 18px;
+    color: #c07b8a;
+  margin: 10px 0 25px 0;
+}
+
+.collection-container{
+     max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.collection-items{
+    width: 300px;
+
+}
+
+.collection-items h3{
+    font-size: 20px;
+    margin: 10px 0;
+}
+.collection-items span{
+ color: #E55473;
+}
+.collection-items h2{
+    font-size: 20px;
+   
+}
+
+.collection-items img{
+    width: 100%;
+}
+
+#btn{
+    display: block;
+    margin: 30px auto 0 auto;
+}
+
+
+
+/* flower section style */
+.flowers-item {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+
+.pink-flowers {
+  width: 380px;
+  background-color: #e7ece391;
+  border-radius: 50% 50% 0 0;
+  text-align: center;
+  padding-top: 90px;
+}
+.red-flowers {
+  width: 380px;
+  background-color: #ea6e214c;
+  border-radius: 50% 50% 0 0;
+  text-align: center;
+  padding-top: 90px;
+}
+.yellow-flowers {
+  width: 380px;
+  background-color: #ac94cb38;
+  border-radius: 50% 50% 0 0;
+  text-align: center;
+  padding-top: 90px;
+}
+
+
+.flower-img{
+    width: 200px;
+     height: 100%;
+}
+
+.flowers-name{
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0 50px 0;
+}
+
+.flowers-name a {
+  color: #111010;
+  text-align: center;
+}
+
+
+/* Our support section style */
+.support-container{
+      max-width: 1200px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  background-color: #ede7e860;
+  text-align: center;
+  padding: 50px 0;
+  border-radius: 5px;
+}
+
+.support-team h6 {
+  font-size: 16px;
+  margin-top: 10px;
+}
+ 
+
+/* hot deal section style */
+
+.hot-deal-section{
+    background-color: #f4f7f2;
+}
+.hot-deal-content{
+    
+   display: flex;
+  margin: 0 auto;
+
+  width: 1200px;
+ 
+  align-items: center;
+  padding: 50px;
+  margin-top: 100px;
+}
+
+#hot-deal-title{
+    width: 50%;
+}
+.hot-deal-img{
+    width: 50%;
+     text-align: center;
+}
+
+
+/* instagram section style */
+.instagram-section{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 0;
+}
+.instagram-img{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.instagram-img img{
+    width: 280px;
+}
+
+/* Coupon Section */
+
+.cupon-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-image: url("../Flower Asset/Rectangle 9.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 100px 0;
+  
+}
+
+.cupon-form{
+    text-align: center;
+}
+
+.email{
+    padding: 12px 20px;
+  width: 400px;
+  border: 0;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+
+
+/* footer section style */
+footer {
+  background-color: #111010;
+  padding: 100px;
+  margin-top: 90px;
+  text-align: center;
+}
+
+footer h2 {
+  color: #e55473;
+}
+
+footer span {
+  color: #ffffff;
+}
+
+footer p {
+  color: #c9d0c4;
+  margin: 15px 0;
+}
+
+footer small {
+  color: #626361;
+}
+
+
+/* res */
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column-reverse;
+    text-align: center;
+   
+    margin-bottom: 20px;
+  }
+  .banner-content h1{
+    font-size: 32px;
+  }
+  .banner-content p{
+    font-size: 16px;
+  }
+  .banner-content {
+    width: 100%;
+    padding-right: 0;
+    margin-bottom: 20px;
+  }
+  .banner-img {
+    width: 70%;
+     padding: 30px;
+  }
+
+  .collection-container{
+    flex-direction: column;
+    align-items: center;
+  }
+}
